@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-  res.send("Welcome to Batch13 🚀");
+  res.send("Welcome to JSPM Cloud DevOps sessions 🚀");
 });
 
 const port = process.env.PORT || 3000;
